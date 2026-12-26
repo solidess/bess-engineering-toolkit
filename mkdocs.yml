@@ -1,0 +1,26 @@
+site_name: SolidESS (MegSolid) BESS Engineering Docs
+site_description: Official hybrid solid-state BESS sizing, civil foundation loads, PCS topology selection, thermal safety, and FAT/SAT documentation by SolidESS (MegSolid).
+site_url: https://solidess.readthedocs.io/
+repo_url: https://github.com/solidess/bess-engineering-toolkit
+repo_name: solidess/bess-engineering-toolkit
+
+theme:
+  name: material
+  palette:
+    primary: custom
+    accent: custom
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Architecture Overview: index.md
+  - C&I & Utility BESS Sizing: ci-utility-sizing.md
+  - 48V / 400V / 690V Interconnection & PCS: pcs-interconnection.md
+  - Thermal Safety & OEM Benchmarks: safety-compliance-benchmarks.md
+  - FAT, SAT, Zero-Export & Archives: fat-sat-scada-checklist.md
