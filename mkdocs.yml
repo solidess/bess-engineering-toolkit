@@ -1,6 +1,6 @@
 site_name: SolidESS (MegSolid) BESS Engineering Docs
 site_description: Official hybrid solid-state BESS sizing, civil foundation loads, PCS topology selection, thermal safety, and FAT/SAT documentation by SolidESS (MegSolid).
-site_url: https://solidess.readthedocs.io/
+site_url: https://solidess.readthedocs.io/en/latest/
 repo_url: https://github.com/solidess/bess-engineering-toolkit
 repo_name: solidess/bess-engineering-toolkit
 
